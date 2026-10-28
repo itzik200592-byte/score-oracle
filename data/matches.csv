@@ -12577,7 +12577,7 @@ date,league,hg,ag,played,o_h,o_d,o_a,o_ov,o_un,src,home,away,n_src,xg_h,xg_a,sea
 2026-10-21,CL,,,False,,,,,,espn,Lille,Galatasaray,1,,,2026,,
 2026-10-21,CL,,,False,,,,,,espn,Real Madrid,RB Leipzig,1,,,2026,,
 2026-10-21,CL,,,False,,,,,,espn,Sporting,LASK Linz,1,,,2026,,
-2026-10-21,LL,,,False,3.42,3.29,2.15,1.91,1.83,football-data,Levante,Ath Bilbao,2,,,2026,1.131483568804757,1.474072167203234
+2026-10-21,LL,3.0,1.0,True,3.42,3.29,2.15,1.91,1.83,football-data,Levante,Ath Bilbao,2,1.84305,1.71396,2026,1.131483568804757,1.474072167203234
 2026-10-22,EL,,,False,,,,,,espn,Ararat-Armenia,AZ Alkmaar,1,,,2026,,
 2026-10-22,EL,,,False,,,,,,espn,Beşiktaş,Crystal Palace,1,,,2026,,
 2026-10-22,EL,,,False,,,,,,espn,Bournemouth,Milan,1,,,2026,,
@@ -12596,64 +12596,65 @@ date,league,hg,ag,played,o_h,o_d,o_a,o_ov,o_un,src,home,away,n_src,xg_h,xg_a,sea
 2026-10-22,EL,,,False,,,,,,espn,TSG Hoffenheim,Lyon,1,,,2026,,
 2026-10-22,EL,,,False,,,,,,espn,Union St.-Gilloise,Hapoel Be'er Sheva,1,,,2026,,
 2026-10-22,EL,,,False,,,,,,espn,Viktoria Plzeň,Levski Sofia,1,,,2026,,
-2026-10-23,L1,,,False,,,,,,espn,Brest,Nice,1,,,2026,,
-2026-10-23,LL,,,False,,,,,,espn,Alaves,Malaga,1,,,2026,,
-2026-10-23,PL,,,False,,,,,,espn,Ipswich,Nott'm Forest,1,,,2026,,
-2026-10-23,SA,,,False,,,,,,espn,Torino,Monza,1,,,2026,,
-2026-10-24,IL,,,False,,,,,,thesportsdb,Hapoel Jerusalem,Hapoel Tel-Aviv,1,,,2026,,
-2026-10-24,IL,,,False,,,,,,thesportsdb,Hapoel Kiryat Shmona,Bnei Sakhnin,1,,,2026,,
-2026-10-24,IL,,,False,,,,,,thesportsdb,Hapoel Ramat Gan,Maccabi Petah Tikva,1,,,2026,,
-2026-10-24,IL,,,False,,,,,,thesportsdb,Ironi Tiberias,Maccabi Netanya,1,,,2026,,
-2026-10-24,IL,,,False,,,,,,thesportsdb,Maccabi Tel Aviv,Hapoel Haifa,1,,,2026,,
-2026-10-24,L1,,,False,,,,,,espn,Lens,Paris FC,1,,,2026,,
-2026-10-24,L1,,,False,,,,,,espn,Toulouse,Troyes,1,,,2026,,
-2026-10-24,LL,,,False,,,,,,espn,Ath Madrid,Deportivo,1,,,2026,,
-2026-10-24,LL,,,False,,,,,,espn,Santander,Espanol,1,,,2026,,
-2026-10-24,LL,,,False,,,,,,espn,Valencia,Villarreal,1,,,2026,,
-2026-10-24,LL,,,False,,,,,,espn,Vallecano,Elche,1,,,2026,,
-2026-10-24,PL,,,False,,,,,,espn,Arsenal,Everton,1,,,2026,,
-2026-10-24,PL,,,False,,,,,,espn,Aston Villa,Man City,1,,,2026,,
-2026-10-24,PL,,,False,,,,,,espn,Chelsea,Tottenham,1,,,2026,,
-2026-10-24,PL,,,False,,,,,,espn,Coventry,Fulham,1,,,2026,,
-2026-10-24,SA,,,False,,,,,,espn,Cagliari,Bologna,1,,,2026,,
-2026-10-24,SA,,,False,,,,,,espn,Como,Sassuolo,1,,,2026,,
-2026-10-24,SA,,,False,,,,,,espn,Lazio,Parma,1,,,2026,,
-2026-10-24,SA,,,False,,,,,,espn,Napoli,Roma,1,,,2026,,
-2026-10-25,IL,,,False,,,,,,thesportsdb,Hapoel Petah Tikva,Beitar Jerusalem,1,,,2026,,
-2026-10-25,L1,,,False,,,,,,espn,Angers,Lorient,1,,,2026,,
-2026-10-25,L1,,,False,,,,,,espn,Auxerre,Le Mans,1,,,2026,,
-2026-10-25,L1,,,False,,,,,,espn,Marseille,Le Havre,1,,,2026,,
-2026-10-25,L1,,,False,,,,,,espn,Monaco,Lille,1,,,2026,,
-2026-10-25,L1,,,False,,,,,,espn,Paris SG,Lyon,1,,,2026,,
-2026-10-25,L1,,,False,,,,,,espn,Rennes,Strasbourg,1,,,2026,,
-2026-10-25,LL,,,False,,,,,,espn,Ath Bilbao,Getafe,1,,,2026,,
-2026-10-25,LL,,,False,,,,,,espn,Barcelona,Real Madrid,1,,,2026,,
-2026-10-25,LL,,,False,,,,,,espn,Celta,Betis,1,,,2026,,
-2026-10-25,LL,,,False,,,,,,espn,Sociedad,Levante,1,,,2026,,
-2026-10-25,PL,,,False,,,,,,espn,Crystal Palace,Newcastle,1,,,2026,,
-2026-10-25,PL,,,False,,,,,,espn,Hull,Brentford,1,,,2026,,
-2026-10-25,PL,,,False,,,,,,espn,Liverpool,Brighton,1,,,2026,,
-2026-10-25,PL,,,False,,,,,,espn,Man United,Bournemouth,1,,,2026,,
-2026-10-25,PL,,,False,,,,,,espn,Sunderland,Leeds,1,,,2026,,
-2026-10-25,SA,,,False,,,,,,espn,Atalanta,Frosinone,1,,,2026,,
-2026-10-25,SA,,,False,,,,,,espn,Genoa,Venezia,1,,,2026,,
-2026-10-25,SA,,,False,,,,,,espn,Inter,Fiorentina,1,,,2026,,
-2026-10-25,SA,,,False,,,,,,espn,Lecce,Juventus,1,,,2026,,
-2026-10-25,SA,,,False,,,,,,espn,Udinese,Milan,1,,,2026,,
-2026-10-26,IL,,,False,,,,,,thesportsdb,Maccabi Haifa,Hapoel Be'er Sheva,1,,,2026,,
-2026-10-26,LL,,,False,,,,,,espn,Sevilla,Osasuna,1,,,2026,,
-2026-10-27,SA,,,False,,,,,,espn,Roma,Cagliari,1,,,2026,,
-2026-10-27,SA,,,False,,,,,,espn,Sassuolo,Lazio,1,,,2026,,
-2026-10-27,SA,,,False,,,,,,espn,Torino,Como,1,,,2026,,
-2026-10-28,SA,,,False,,,,,,espn,Genoa,Juventus,1,,,2026,,
-2026-10-28,SA,,,False,,,,,,espn,Milan,Bologna,1,,,2026,,
-2026-10-28,SA,,,False,,,,,,espn,Monza,Napoli,1,,,2026,,
-2026-10-28,SA,,,False,,,,,,espn,Parma,Udinese,1,,,2026,,
-2026-10-28,SA,,,False,,,,,,espn,Venezia,Inter,1,,,2026,,
-2026-10-29,SA,,,False,,,,,,espn,Fiorentina,Atalanta,1,,,2026,,
-2026-10-29,SA,,,False,,,,,,espn,Frosinone,Lecce,1,,,2026,,
+2026-10-23,L1,1.0,2.0,True,2.21,3.49,3.11,1.69,2.1,football-data,Brest,Nice,2,2.11691,0.689003,2026,1.575568900117431,1.3034331890457815
+2026-10-23,LL,1.0,1.0,True,1.62,3.77,5.65,2.0,1.77,football-data,Alaves,Malaga,2,1.80426,0.805685,2026,1.7238665444532424,0.8203708699526568
+2026-10-23,PL,1.0,1.0,True,3.01,3.44,2.28,1.72,2.06,football-data,Ipswich,Nott'm Forest,2,0.856862,2.75509,2026,1.3098845802355517,1.5289828832800987
+2026-10-23,SA,3.0,2.0,True,2.09,3.45,3.43,1.79,1.96,football-data,Torino,Monza,2,1.44549,0.441913,2026,1.5648245737206423,1.182657826628932
+2026-10-24,IL,0.0,3.0,True,,,,,,thesportsdb,Hapoel Jerusalem,Hapoel Tel-Aviv,1,,,2026,,
+2026-10-24,IL,0.0,1.0,True,,,,,,thesportsdb,Hapoel Kiryat Shmona,Bnei Sakhnin,1,,,2026,,
+2026-10-24,IL,1.0,2.0,True,,,,,,thesportsdb,Hapoel Ramat Gan,Maccabi Petah Tikva,1,,,2026,,
+2026-10-24,IL,1.0,1.0,True,,,,,,thesportsdb,Ironi Tiberias,Maccabi Netanya,1,,,2026,,
+2026-10-24,IL,6.0,2.0,True,,,,,,thesportsdb,Maccabi Tel Aviv,Hapoel Haifa,1,,,2026,,
+2026-10-24,L1,2.0,1.0,True,2.39,3.56,2.74,1.62,2.21,football-data,Lens,Paris FC,2,0.703139,0.705389,2026,1.5482493251427931,1.4356625160031327
+2026-10-24,LL,1.0,0.0,True,1.26,5.81,10.67,1.54,2.38,football-data,Ath Madrid,Deportivo,2,2.21854,2.23522,2026,2.426024757503579,0.7140828207664301
+2026-10-24,LL,2.0,1.0,True,2.37,3.6,2.76,1.63,2.21,football-data,Santander,Espanol,2,2.82622,0.580589,2026,1.5534631981704052,1.4273286753835648
+2026-10-24,LL,1.0,2.0,True,3.16,3.57,2.15,1.7,2.08,football-data,Valencia,Villarreal,2,1.1723,1.506,2026,1.2803368231250392,1.5908071920982376
+2026-10-24,LL,0.0,3.0,True,1.77,3.72,4.36,1.82,1.91,football-data,Vallecano,Elche,2,1.23307,2.40158,2026,1.7075157111426011,1.0099880033790838
+2026-10-24,PL,2.0,0.0,True,1.43,4.41,7.27,1.8,1.94,football-data,Arsenal,Everton,2,2.28617,0.721815,2026,1.9878114439240107,0.7614280254942898
+2026-10-24,PL,2.0,1.0,True,4.73,4.26,1.62,1.5,2.49,football-data,Aston Villa,Man City,2,0.645964,2.28542,2026,1.1469557781000148,2.0667579408794774
+2026-10-24,PL,0.0,2.0,True,1.69,4.12,4.35,1.5,2.5,football-data,Chelsea,Tottenham,2,0.460466,0.979641,2026,2.0137278341276277,1.201524652157482
+2026-10-24,PL,0.0,1.0,True,3.04,3.46,2.23,1.7,2.07,football-data,Coventry,Fulham,2,0.402537,0.572746,2026,1.306085469319498,1.5522966342213984
+2026-10-24,SA,0.0,2.0,True,3.07,3.07,2.44,2.14,1.67,football-data,Cagliari,Bologna,2,0.240178,1.78092,2026,1.119524418320355,1.2791703463279964
+2026-10-24,SA,2.0,0.0,True,1.49,4.6,5.78,1.43,2.71,football-data,Como,Sassuolo,2,2.32125,0.286436,2026,2.2666724971551235,1.0950541675382537
+2026-10-24,SA,2.0,1.0,True,1.39,4.56,8.18,1.83,1.92,football-data,Lazio,Parma,2,1.66752,0.953123,2026,2.0176003297872307,0.7040953620958598
+2026-10-24,SA,3.0,3.0,True,2.76,3.32,2.51,1.84,1.91,football-data,Napoli,Roma,2,2.98059,1.96142,2026,1.3087300708725604,1.381142381740079
+2026-10-25,IL,0.0,1.0,True,,,,,,thesportsdb,Hapoel Petah Tikva,Beitar Jerusalem,1,,,2026,,
+2026-10-25,L1,0.0,0.0,True,2.86,3.28,2.42,1.97,1.77,football-data,Angers,Lorient,2,0.338815,1.04567,2026,1.2142199407853962,1.3390616519617657
+2026-10-25,L1,1.0,1.0,True,2.08,3.59,3.22,1.67,2.12,football-data,Auxerre,Le Mans,2,1.13542,1.49983,2026,1.6333187490234524,1.2778071815176069
+2026-10-25,L1,4.0,3.0,True,1.55,4.38,5.09,1.52,2.41,football-data,Marseille,Le Havre,2,1.81154,2.71435,2026,2.091112291964598,1.0759517694078709
+2026-10-25,L1,1.0,1.0,True,2.04,3.43,3.46,1.78,1.96,football-data,Monaco,Lille,2,1.87772,0.606814,2026,1.5807109059018845,1.172801268602066
+2026-10-25,L1,3.0,0.0,True,1.75,4.2,3.92,1.41,2.75,football-data,Rennes,Strasbourg,2,1.7444,0.904529,2026,2.061539715777191,1.3363311654853478
+2026-10-25,L1,0.0,0.0,True,1.59,4.13,4.97,1.59,2.26,football-data,Toulouse,Troyes,3,0.523533,0.335851,2026,1.990167466910792,1.0503723454370797
+2026-10-25,LL,4.0,0.0,True,1.56,3.81,6.11,2.24,1.6,football-data,Ath Bilbao,Getafe,2,0.699958,0.349426,2026,1.6553851284931338,0.6980665625655241
+2026-10-25,LL,1.0,2.0,True,1.6,5.23,3.98,1.16,4.78,football-data,Barcelona,Real Madrid,2,1.64098,1.94936,2026,2.652281353613564,1.6781861481754012
+2026-10-25,LL,0.0,0.0,True,2.89,3.37,2.35,1.79,1.94,football-data,Celta,Betis,2,0.80399,1.07303,2026,1.2886835988371348,1.4490704667310965
+2026-10-25,LL,2.0,1.0,True,1.64,4.08,4.74,1.56,2.32,football-data,Sociedad,Levante,2,2.92365,0.754338,2026,1.9840407610625963,1.1027953244877797
+2026-10-25,PL,0.0,2.0,True,2.86,3.58,2.28,1.57,2.3,football-data,Crystal Palace,Newcastle,2,2.02904,1.29755,2026,1.4351050417709132,1.6237613890201104
+2026-10-25,PL,1.0,1.0,True,4.6,3.92,1.69,1.63,2.19,football-data,Hull,Brentford,2,1.93749,1.70706,2026,1.081633527548512,1.8915297511525337
+2026-10-25,PL,2.0,0.0,True,2.09,3.76,3.13,1.53,2.41,football-data,Liverpool,Brighton,2,1.2818,1.31352,2026,1.7462322348761952,1.4006603631300432
+2026-10-25,PL,0.0,3.0,True,2.1,3.63,3.19,1.6,2.26,football-data,Man United,Bournemouth,2,0.84372,2.56254,2026,1.6838507628253898,1.3380485556866064
+2026-10-25,PL,0.0,0.0,True,3.04,3.21,2.35,2.07,1.7,football-data,Sunderland,Leeds,2,1.02357,1.06511,2026,1.1380940201046796,1.3249012250976515
+2026-10-25,SA,4.0,4.0,True,1.79,4.11,3.75,1.38,2.91,football-data,Atalanta,Frosinone,2,4.32055,1.51129,2026,2.0751739070685202,1.406068389534085
+2026-10-25,SA,1.0,0.0,True,2.08,3.34,3.49,1.91,1.83,football-data,Genoa,Venezia,2,0.782062,1.66201,2026,1.4987598393741468,1.1127689532594192
+2026-10-25,SA,2.0,1.0,True,1.34,5.31,7.7,1.4,2.8,football-data,Inter,Fiorentina,2,2.74862,0.283219,2026,2.4713070160793205,0.9592775183310976
+2026-10-25,SA,0.0,2.0,True,7.31,4.32,1.43,1.81,1.93,football-data,Lecce,Juventus,2,0.762428,0.796691,2026,0.7595215410203597,1.97574209822695
+2026-10-25,SA,0.0,2.0,True,5.02,3.76,1.66,1.83,1.91,football-data,Udinese,Milan,2,0.787324,3.25498,2026,0.935064122611844,1.7720965601224041
+2026-10-26,IL,2.0,5.0,True,,,,,,thesportsdb,Maccabi Haifa,Hapoel Be'er Sheva,1,,,2026,,
+2026-10-26,L1,2.0,0.0,True,1.43,4.94,6.1,1.37,2.93,football-data,Paris SG,Lyon,2,1.02798,0.473837,2026,2.4021726383016304,1.106164361092877
+2026-10-26,LL,2.0,0.0,True,1.92,3.36,4.0,2.1,1.67,football-data,Sevilla,Osasuna,2,0.873541,0.757546,2026,1.4840214669185248,0.9552689787258108
+2026-10-27,SA,4.0,2.0,True,1.31,5.33,9.31,1.61,2.28,football-data,Roma,Cagliari,2,3.85275,2.47889,2026,2.2994335556283327,0.7432739678162481
+2026-10-27,SA,2.0,6.0,True,3.33,3.54,2.09,1.66,2.15,football-data,Sassuolo,Lazio,2,1.06739,4.35541,2026,1.2747564440105486,1.6480642400845102
+2026-10-27,SA,1.0,3.0,True,4.5,3.8,1.74,1.65,2.17,football-data,Torino,Como,2,1.45119,2.70766,2026,1.0937821611027199,1.8498448112030363
+2026-10-28,SA,,,False,5.18,3.66,1.68,2.03,1.73,football-data,Genoa,Juventus,2,,,2026,0.8469747163564659,1.6612746944360246
+2026-10-28,SA,,,False,1.62,3.91,5.3,1.81,1.94,football-data,Milan,Bologna,2,,,2026,1.8220607839934706,0.9160035930743505
+2026-10-28,SA,,,False,4.35,3.89,1.74,1.69,2.11,football-data,Monza,Napoli,2,,,2026,1.0798700497941311,1.8199453852961391
+2026-10-28,SA,,,False,2.9,3.14,2.49,2.17,1.65,football-data,Parma,Udinese,2,,,2026,1.139996911837388,1.2482689061187973
+2026-10-28,SA,,,False,7.73,5.47,1.33,1.34,3.17,football-data,Venezia,Inter,2,,,2026,1.0291348159811813,2.5972841046498263
+2026-10-29,SA,,,False,2.18,3.62,3.01,1.59,2.27,football-data,Fiorentina,Atalanta,2,,,2026,1.6515860304591419,1.3830402844232432
+2026-10-29,SA,,,False,1.66,4.13,4.49,1.44,2.67,football-data,Frosinone,Lecce,2,,,2026,2.095282904778344,1.2341688526278076
 2026-10-30,L1,,,False,,,,,,espn,Le Havre,Paris SG,1,,,2026,,
 2026-10-30,L1,,,False,,,,,,espn,Lille,Lens,1,,,2026,,
+2026-10-30,L1,,,False,,,,,,espn,Nice,Rennes,1,,,2026,,
 2026-10-30,LL,,,False,,,,,,espn,Villarreal,Espanol,1,,,2026,,
 2026-10-31,IL,,,False,,,,,,thesportsdb,Beitar Jerusalem,Hapoel Kiryat Shmona,1,,,2026,,
 2026-10-31,IL,,,False,,,,,,thesportsdb,Bnei Sakhnin,Ironi Tiberias,1,,,2026,,
@@ -12662,9 +12663,6 @@ date,league,hg,ag,played,o_h,o_d,o_a,o_ov,o_un,src,home,away,n_src,xg_h,xg_a,sea
 2026-10-31,IL,,,False,,,,,,thesportsdb,Hapoel Tel-Aviv,Maccabi Haifa,1,,,2026,,
 2026-10-31,IL,,,False,,,,,,thesportsdb,Maccabi Netanya,Hapoel Jerusalem,1,,,2026,,
 2026-10-31,IL,,,False,,,,,,thesportsdb,Maccabi Petah Tikva,Hapoel Be'er Sheva,1,,,2026,,
-2026-10-31,L1,,,False,,,,,,espn,Lorient,Brest,1,,,2026,,
-2026-10-31,L1,,,False,,,,,,espn,Lyon,Angers,1,,,2026,,
-2026-10-31,L1,,,False,,,,,,espn,Nice,Rennes,1,,,2026,,
 2026-10-31,L1,,,False,,,,,,espn,Troyes,Le Mans,1,,,2026,,
 2026-10-31,LL,,,False,,,,,,espn,Barcelona,Alaves,1,,,2026,,
 2026-10-31,LL,,,False,,,,,,espn,Betis,Malaga,1,,,2026,,
@@ -12681,6 +12679,7 @@ date,league,hg,ag,played,o_h,o_d,o_a,o_ov,o_un,src,home,away,n_src,xg_h,xg_a,sea
 2026-10-31,SA,,,False,,,,,,espn,Bologna,Monza,1,,,2026,,
 2026-10-31,SA,,,False,,,,,,espn,Milan,Inter,1,,,2026,,
 2026-10-31,SA,,,False,,,,,,espn,Udinese,Roma,1,,,2026,,
+2026-11-01,L1,,,False,,,,,,espn,Lyon,Angers,1,,,2026,,
 2026-11-01,L1,,,False,,,,,,espn,Marseille,Toulouse,1,,,2026,,
 2026-11-01,L1,,,False,,,,,,espn,Paris FC,Monaco,1,,,2026,,
 2026-11-01,L1,,,False,,,,,,espn,Strasbourg,Auxerre,1,,,2026,,
@@ -12694,6 +12693,7 @@ date,league,hg,ag,played,o_h,o_d,o_a,o_ov,o_un,src,home,away,n_src,xg_h,xg_a,sea
 2026-11-01,SA,,,False,,,,,,espn,Juventus,Napoli,1,,,2026,,
 2026-11-01,SA,,,False,,,,,,espn,Lazio,Cagliari,1,,,2026,,
 2026-11-01,SA,,,False,,,,,,espn,Lecce,Genoa,1,,,2026,,
+2026-11-02,L1,,,False,,,,,,espn,Lorient,Brest,1,,,2026,,
 2026-11-02,LL,,,False,,,,,,espn,Deportivo,Osasuna,1,,,2026,,
 2026-11-02,PL,,,False,,,,,,espn,Newcastle,Everton,1,,,2026,,
 2026-11-02,SA,,,False,,,,,,espn,Atalanta,Parma,1,,,2026,,
@@ -12716,3 +12716,67 @@ date,league,hg,ag,played,o_h,o_d,o_a,o_ov,o_un,src,home,away,n_src,xg_h,xg_a,sea
 2026-11-04,CL,,,False,,,,,,espn,RB Leipzig,Man City,1,,,2026,,
 2026-11-04,CL,,,False,,,,,,espn,Slavia Praha,Arsenal,1,,,2026,,
 2026-11-04,CL,,,False,,,,,,espn,Viking FK,Sabah FK,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,AZ Alkmaar,Juventus,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Anderlecht,RB Salzburg,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Benfica,Lech Poznan,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Celta,Union St.-Gilloise,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Celtic,Beşiktaş,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Crystal Palace,TSG Hoffenheim,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Hapoel Be'er Sheva,OFI Crete,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Leverkusen,Marseille,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Levski Sofia,Jagiellonia Bialystok,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Lillestrom,Viktoria Plzeň,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Milan,Ferencvaros,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,NEC Nijmegen,Omonia Nicosia,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Rennes,Olympiakos,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,SK Sturm Graz,NK Celje,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Sociedad,Lyon,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Sparta Praha,Bournemouth,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Sunderland,Dinamo Zagreb,1,,,2026,,
+2026-11-05,EL,,,False,,,,,,espn,Torreense,Ararat-Armenia,1,,,2026,,
+2026-11-06,L1,,,False,,,,,,espn,Toulouse,Strasbourg,1,,,2026,,
+2026-11-06,LL,,,False,,,,,,espn,Sevilla,Alaves,1,,,2026,,
+2026-11-06,PL,,,False,,,,,,espn,Everton,Coventry,1,,,2026,,
+2026-11-06,SA,,,False,,,,,,espn,Venezia,Udinese,1,,,2026,,
+2026-11-07,IL,,,False,,,,,,thesportsdb,Hapoel Be'er Sheva,Hapoel Tel-Aviv,1,,,2026,,
+2026-11-07,IL,,,False,,,,,,thesportsdb,Hapoel Jerusalem,Bnei Sakhnin,1,,,2026,,
+2026-11-07,IL,,,False,,,,,,thesportsdb,Hapoel Kiryat Shmona,Hapoel Haifa,1,,,2026,,
+2026-11-07,IL,,,False,,,,,,thesportsdb,Hapoel Petah Tikva,Hapoel Ramat Gan,1,,,2026,,
+2026-11-07,IL,,,False,,,,,,thesportsdb,Ironi Tiberias,Beitar Jerusalem,1,,,2026,,
+2026-11-07,IL,,,False,,,,,,thesportsdb,Maccabi Haifa,Maccabi Netanya,1,,,2026,,
+2026-11-07,IL,,,False,,,,,,thesportsdb,Maccabi Tel Aviv,Maccabi Petah Tikva,1,,,2026,,
+2026-11-07,L1,,,False,,,,,,espn,Auxerre,Paris FC,1,,,2026,,
+2026-11-07,L1,,,False,,,,,,espn,Paris SG,Troyes,1,,,2026,,
+2026-11-07,LL,,,False,,,,,,espn,Espanol,Deportivo,1,,,2026,,
+2026-11-07,LL,,,False,,,,,,espn,Malaga,Santander,1,,,2026,,
+2026-11-07,LL,,,False,,,,,,espn,Osasuna,Ath Bilbao,1,,,2026,,
+2026-11-07,LL,,,False,,,,,,espn,Valencia,Real Madrid,1,,,2026,,
+2026-11-07,PL,,,False,,,,,,espn,Arsenal,Hull,1,,,2026,,
+2026-11-07,PL,,,False,,,,,,espn,Fulham,Newcastle,1,,,2026,,
+2026-11-07,PL,,,False,,,,,,espn,Leeds,Tottenham,1,,,2026,,
+2026-11-07,PL,,,False,,,,,,espn,Nott'm Forest,Man City,1,,,2026,,
+2026-11-07,SA,,,False,,,,,,espn,Cagliari,Frosinone,1,,,2026,,
+2026-11-07,SA,,,False,,,,,,espn,Parma,Bologna,1,,,2026,,
+2026-11-07,SA,,,False,,,,,,espn,Roma,Sassuolo,1,,,2026,,
+2026-11-07,SA,,,False,,,,,,espn,Torino,Lecce,1,,,2026,,
+2026-11-08,L1,,,False,,,,,,espn,Angers,Nice,1,,,2026,,
+2026-11-08,L1,,,False,,,,,,espn,Brest,Lyon,1,,,2026,,
+2026-11-08,L1,,,False,,,,,,espn,Le Havre,Lorient,1,,,2026,,
+2026-11-08,L1,,,False,,,,,,espn,Le Mans,Monaco,1,,,2026,,
+2026-11-08,L1,,,False,,,,,,espn,Lens,Marseille,1,,,2026,,
+2026-11-08,L1,,,False,,,,,,espn,Rennes,Lille,1,,,2026,,
+2026-11-08,LL,,,False,,,,,,espn,Ath Madrid,Barcelona,1,,,2026,,
+2026-11-08,LL,,,False,,,,,,espn,Celta,Levante,1,,,2026,,
+2026-11-08,LL,,,False,,,,,,espn,Elche,Betis,1,,,2026,,
+2026-11-08,LL,,,False,,,,,,espn,Sociedad,Vallecano,1,,,2026,,
+2026-11-08,LL,,,False,,,,,,espn,Villarreal,Getafe,1,,,2026,,
+2026-11-08,PL,,,False,,,,,,espn,Brighton,Brentford,1,,,2026,,
+2026-11-08,PL,,,False,,,,,,espn,Crystal Palace,Liverpool,1,,,2026,,
+2026-11-08,PL,,,False,,,,,,espn,Ipswich,Bournemouth,1,,,2026,,
+2026-11-08,PL,,,False,,,,,,espn,Man United,Aston Villa,1,,,2026,,
+2026-11-08,PL,,,False,,,,,,espn,Sunderland,Chelsea,1,,,2026,,
+2026-11-08,SA,,,False,,,,,,espn,Fiorentina,Juventus,1,,,2026,,
+2026-11-08,SA,,,False,,,,,,espn,Genoa,Milan,1,,,2026,,
+2026-11-08,SA,,,False,,,,,,espn,Inter,Como,1,,,2026,,
+2026-11-08,SA,,,False,,,,,,espn,Monza,Atalanta,1,,,2026,,
+2026-11-08,SA,,,False,,,,,,espn,Napoli,Lazio,1,,,2026,,
