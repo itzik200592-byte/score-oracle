@@ -1,70 +1,16 @@
 [
  {
   "league": "IL",
-  "date": "2026-10-19",
-  "home": "Beitar Jerusalem",
-  "away": "Maccabi Tel Aviv"
- },
- {
-  "league": "IL",
-  "date": "2026-10-18",
-  "home": "Hapoel Be'er Sheva",
-  "away": "Hapoel Jerusalem"
- },
- {
-  "league": "CL",
-  "date": "2026-10-21",
-  "home": "Aston Villa",
-  "away": "Viking FK"
- },
- {
-  "league": "SA",
-  "date": "2026-10-18",
-  "home": "Fiorentina",
-  "away": "Como"
- },
- {
-  "league": "PL",
-  "date": "2026-10-18",
-  "home": "Brighton",
-  "away": "Crystal Palace"
- },
- {
-  "league": "PL",
-  "date": "2026-10-18",
-  "home": "Bournemouth",
-  "away": "Sunderland"
- },
- {
-  "league": "PL",
-  "date": "2026-10-18",
-  "home": "Leeds",
-  "away": "Man United"
- },
- {
-  "league": "L1",
-  "date": "2026-10-18",
-  "home": "Angers",
-  "away": "Marseille"
- },
- {
-  "league": "LL",
-  "date": "2026-10-18",
-  "home": "Osasuna",
-  "away": "Santander"
- },
- {
-  "league": "IL",
-  "date": "2026-10-26",
-  "home": "Maccabi Haifa",
+  "date": "2026-11-01",
+  "home": "Maccabi Petah Tikva",
   "away": "Hapoel Be'er Sheva",
   "fix": true
  },
  {
   "league": "IL",
-  "date": "2026-10-25",
-  "home": "Hapoel Petah Tikva",
-  "away": "Beitar Jerusalem",
+  "date": "2026-11-06",
+  "home": "Maccabi Tel Aviv",
+  "away": "Maccabi Petah Tikva",
   "fix": true
  }
 ]
