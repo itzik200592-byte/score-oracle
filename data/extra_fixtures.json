@@ -1,16 +1,16 @@
 [
  {
   "league": "IL",
-  "date": "2026-11-01",
-  "home": "Maccabi Petah Tikva",
-  "away": "Hapoel Be'er Sheva",
+  "date": "2026-11-06",
+  "home": "Maccabi Tel Aviv",
+  "away": "Maccabi Petah Tikva",
   "fix": true
  },
  {
   "league": "IL",
-  "date": "2026-11-06",
-  "home": "Maccabi Tel Aviv",
-  "away": "Maccabi Petah Tikva",
+  "date": "2026-11-08",
+  "home": "Hapoel Be'er Sheva",
+  "away": "Hapoel Tel-Aviv",
   "fix": true
  }
 ]
