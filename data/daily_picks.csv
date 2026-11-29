@@ -85,10 +85,13 @@ made,date,league,home,away,key,label,p,price,rank,result,hit,settled,pnl
 2026-11-27T12:22,2026-11-28,LL,Betis,Vallecano,1,Betis מנצחת,59.0,1.58,1,0-1,False,True,-1.0
 2026-11-27T12:22,2026-11-28,L1,Angers,Lens,2,Lens מנצחת,56.0,1.68,2,2-5,True,True,0.68
 2026-11-27T12:22,2026-11-28,L1,Nice,Troyes,1,Nice מנצחת,56.0,1.67,3,4-1,True,True,0.67
-2026-11-27T12:22,2026-11-29,PL,Brighton,Newcastle,1,Brighton מנצחת,60.0,1.56,1,,False,False,
-2026-11-27T12:22,2026-11-29,SA,Sassuolo,Napoli,2,Napoli מנצחת,57.0,1.65,2,,False,False,
-2026-11-27T12:22,2026-11-29,PL,Everton,Liverpool,2,Liverpool מנצחת,53.0,1.76,3,,False,False,
+2026-11-27T12:22,2026-11-29,PL,Brighton,Newcastle,1,Brighton מנצחת,60.0,1.56,1,0-1,False,True,-1.0
+2026-11-27T12:22,2026-11-29,SA,Sassuolo,Napoli,2,Napoli מנצחת,57.0,1.65,2,0-0,False,True,-1.0
+2026-11-27T12:22,2026-11-29,PL,Everton,Liverpool,2,Liverpool מנצחת,53.0,1.76,3,1-1,False,True,-1.0
 2026-11-27T23:30,2026-11-30,SA,Cagliari,Milan,2,Milan מנצחת,55.0,1.7,1,,False,False,
 2026-11-27T23:30,2026-11-30,SA,Lecce,Atalanta,2,Atalanta מנצחת,52.0,1.84,2,,False,False,
 2026-11-27T23:30,2026-11-30,LL,Espanol,Getafe,1,Espanol מנצחת,46.0,2.06,3,,False,False,
 2026-11-28T17:35,2026-11-28,PL,Ipswich,Aston Villa,2,Aston Villa מנצחת,49.0,1.96,3,2-2,False,True,-1.0
+2026-11-29T17:54,2026-11-29,PL,Arsenal,Man City,1,Arsenal מנצחת,48.0,1.97,1,,False,False,
+2026-11-29T17:54,2026-11-29,SA,Como,Juventus,1,Como מנצחת,48.0,1.95,2,,False,False,
+2026-11-29T17:54,2026-11-29,LL,Sociedad,Sevilla,1,Sociedad מנצחת,45.0,2.12,3,,False,False,
