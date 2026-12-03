@@ -96,7 +96,7 @@ made,date,league,home,away,key,label,p,price,rank,result,hit,settled,pnl
 2026-11-29T17:54,2026-11-29,SA,Como,Juventus,1,Como מנצחת,48.0,1.95,2,3-0,True,True,0.95
 2026-11-29T17:54,2026-11-29,LL,Sociedad,Sevilla,1,Sociedad מנצחת,45.0,2.12,3,2-4,False,True,-1.0
 2026-12-01T16:07,2026-12-01,PL,Coventry,Ipswich,1,Coventry מנצחת,41.0,2.39,1,2-0,True,True,1.39
-2026-12-01T16:07,2026-12-02,PL,Chelsea,Crystal Palace,1,Chelsea מנצחת,60.0,1.55,1,,False,False,
-2026-12-01T16:07,2026-12-02,PL,Man City,Leeds,1,Man City מנצחת,58.0,1.63,2,,False,False,
-2026-12-01T16:07,2026-12-02,PL,Aston Villa,Everton,1,Aston Villa מנצחת,49.0,1.95,3,,False,False,
+2026-12-01T16:07,2026-12-02,PL,Chelsea,Crystal Palace,1,Chelsea מנצחת,60.0,1.55,1,2-1,True,True,0.55
+2026-12-01T16:07,2026-12-02,PL,Man City,Leeds,1,Man City מנצחת,58.0,1.63,2,2-0,True,True,0.63
+2026-12-01T16:07,2026-12-02,PL,Aston Villa,Everton,1,Aston Villa מנצחת,49.0,1.95,3,2-1,True,True,0.95
 2026-12-01T16:07,2026-12-03,PL,Tottenham,Fulham,1,Tottenham מנצחת,53.0,1.71,1,,False,False,
