@@ -94,4 +94,4 @@ made,date,league,home,away,market,sel,label,odds,model_p,ev,kickoff,stake,result
 2026-11-27T12:22,2026-11-28,LL,Malaga,Ath Bilbao,1x2,a,Ath Bilbao,1.72,54.0,-7.1,,1.0,3-4,0.72,True,favourite
 2026-12-01T16:07,2026-12-02,PL,Man City,Leeds,1x2,h,Man City,1.63,58.0,-5.5,,1.0,2-0,0.63,True,favourite
 2026-12-01T16:07,2026-12-02,PL,Chelsea,Crystal Palace,1x2,h,Chelsea,1.55,60.0,-7.0,,1.0,2-1,0.55,True,favourite
-2026-12-01T16:07,2026-12-03,PL,Tottenham,Fulham,1x2,h,Tottenham,1.71,53.0,-9.4,,1.0,,,False,favourite
+2026-12-01T16:07,2026-12-03,PL,Tottenham,Fulham,1x2,h,Tottenham,1.71,53.0,-9.4,,1.0,1-1,-1.0,True,favourite
