@@ -95,3 +95,12 @@ made,date,league,home,away,market,sel,label,odds,model_p,ev,kickoff,stake,result
 2026-12-01T16:07,2026-12-02,PL,Man City,Leeds,1x2,h,Man City,1.63,58.0,-5.5,,1.0,2-0,0.63,True,favourite
 2026-12-01T16:07,2026-12-02,PL,Chelsea,Crystal Palace,1x2,h,Chelsea,1.55,60.0,-7.0,,1.0,2-1,0.55,True,favourite
 2026-12-01T16:07,2026-12-03,PL,Tottenham,Fulham,1x2,h,Tottenham,1.71,53.0,-9.4,,1.0,1-1,-1.0,True,favourite
+2026-12-04T20:52,2026-12-05,LL,Villarreal,Sociedad,1x2,h,Villarreal,1.77,54.0,-4.4,,1.0,,,False,favourite
+2026-12-04T20:52,2026-12-05,PL,Aston Villa,Crystal Palace,1x2,h,Aston Villa,1.67,57.0,-4.8,,1.0,,,False,favourite
+2026-12-04T20:52,2026-12-06,PL,Newcastle,Sunderland,1x2,h,Newcastle,1.76,54.0,-5.0,,1.0,,,False,favourite
+2026-12-04T20:52,2026-12-04,SA,Bologna,Roma,1x2,a,Roma,1.75,54.0,-5.5,,1.0,,,False,favourite
+2026-12-04T20:52,2026-12-05,LL,Vallecano,Levante,1x2,h,Vallecano,1.77,53.0,-6.2,,1.0,,,False,favourite
+2026-12-04T20:52,2026-12-06,LL,Ath Madrid,Betis,1x2,h,Ath Madrid,1.6,58.0,-7.2,,1.0,,,False,favourite
+2026-12-04T20:52,2026-12-05,PL,Man United,Coventry,1x2,h,Man United,1.52,61.0,-7.3,,1.0,,,False,favourite
+2026-12-04T20:52,2026-12-06,LL,Ath Bilbao,Real Madrid,1x2,a,Real Madrid,1.54,60.0,-7.6,,1.0,,,False,favourite
+2026-12-04T20:52,2026-12-07,SA,Fiorentina,Cagliari,1x2,h,Fiorentina,1.65,56.0,-7.6,,1.0,,,False,favourite
