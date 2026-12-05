@@ -103,12 +103,15 @@ made,date,league,home,away,key,label,p,price,rank,result,hit,settled,pnl
 2026-12-04T20:52,2026-12-04,SA,Bologna,Roma,2,Roma מנצחת,54.0,1.75,1,1-0,False,True,-1.0
 2026-12-04T20:52,2026-12-04,LL,Alaves,Espanol,1,Alaves מנצחת,48.0,1.93,2,2-2,False,True,-1.0
 2026-12-04T20:52,2026-12-04,L1,Toulouse,Paris SG,x,תיקו,19.0,5.06,3,0-2,False,True,-1.0
-2026-12-04T20:52,2026-12-05,PL,Man United,Coventry,1,Man United מנצחת,61.0,1.52,1,,False,False,
-2026-12-04T20:52,2026-12-05,PL,Aston Villa,Crystal Palace,1,Aston Villa מנצחת,57.0,1.67,2,,False,False,
-2026-12-04T20:52,2026-12-05,LL,Villarreal,Sociedad,1,Villarreal מנצחת,54.0,1.77,3,,False,False,
+2026-12-04T20:52,2026-12-05,PL,Man United,Coventry,1,Man United מנצחת,61.0,1.52,1,3-1,True,True,0.52
+2026-12-04T20:52,2026-12-05,PL,Aston Villa,Crystal Palace,1,Aston Villa מנצחת,57.0,1.67,2,3-3,False,True,-1.0
+2026-12-04T20:52,2026-12-05,LL,Villarreal,Sociedad,1,Villarreal מנצחת,54.0,1.77,3,3-1,True,True,0.77
 2026-12-04T20:52,2026-12-06,LL,Ath Bilbao,Real Madrid,2,Real Madrid מנצחת,60.0,1.54,1,,False,False,
 2026-12-04T20:52,2026-12-06,LL,Ath Madrid,Betis,1,Ath Madrid מנצחת,58.0,1.6,2,,False,False,
 2026-12-04T20:52,2026-12-06,PL,Newcastle,Sunderland,1,Newcastle מנצחת,54.0,1.76,3,,False,False,
 2026-12-05T02:58,2026-12-07,SA,Fiorentina,Cagliari,1,Fiorentina מנצחת,56.0,1.65,1,,False,False,
 2026-12-05T02:58,2026-12-07,SA,Venezia,Sassuolo,1,Venezia מנצחת,42.0,2.17,2,,False,False,
 2026-12-05T02:58,2026-12-07,LL,Sevilla,Malaga,x,תיקו,21.0,4.51,3,,False,False,
+2026-12-05T20:31,2026-12-05,L1,Strasbourg,Lorient,1,Strasbourg מנצחת,47.0,2.03,1,,False,False,
+2026-12-05T20:31,2026-12-05,PL,Brentford,Man City,2,Man City מנצחת,46.0,2.0,2,,False,False,
+2026-12-05T20:31,2026-12-05,L1,Paris FC,Le Mans,x,תיקו,21.0,4.61,3,,False,False,
