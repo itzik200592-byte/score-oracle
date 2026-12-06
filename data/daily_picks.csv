@@ -112,6 +112,6 @@ made,date,league,home,away,key,label,p,price,rank,result,hit,settled,pnl
 2026-12-05T02:58,2026-12-07,SA,Fiorentina,Cagliari,1,Fiorentina מנצחת,56.0,1.65,1,,False,False,
 2026-12-05T02:58,2026-12-07,SA,Venezia,Sassuolo,1,Venezia מנצחת,42.0,2.17,2,,False,False,
 2026-12-05T02:58,2026-12-07,LL,Sevilla,Malaga,x,תיקו,21.0,4.51,3,,False,False,
-2026-12-05T20:31,2026-12-05,L1,Strasbourg,Lorient,1,Strasbourg מנצחת,47.0,2.03,1,,False,False,
-2026-12-05T20:31,2026-12-05,PL,Brentford,Man City,2,Man City מנצחת,46.0,2.0,2,,False,False,
-2026-12-05T20:31,2026-12-05,L1,Paris FC,Le Mans,x,תיקו,21.0,4.61,3,,False,False,
+2026-12-05T20:31,2026-12-05,L1,Strasbourg,Lorient,1,Strasbourg מנצחת,47.0,2.03,1,0-2,False,True,-1.0
+2026-12-05T20:31,2026-12-05,PL,Brentford,Man City,2,Man City מנצחת,46.0,2.0,2,1-1,False,True,-1.0
+2026-12-05T20:31,2026-12-05,L1,Paris FC,Le Mans,x,תיקו,21.0,4.61,3,0-0,True,True,3.61
