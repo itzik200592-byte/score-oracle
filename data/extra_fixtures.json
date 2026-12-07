@@ -5,5 +5,12 @@
   "home": "Maccabi Netanya",
   "away": "Maccabi Petah Tikva",
   "fix": true
+ },
+ {
+  "league": "IL",
+  "date": "2026-12-11",
+  "home": "Hapoel Petah Tikva",
+  "away": "Ironi Tiberias",
+  "fix": true
  }
 ]
