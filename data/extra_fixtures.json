@@ -12,5 +12,19 @@
   "home": "Hapoel Petah Tikva",
   "away": "Ironi Tiberias",
   "fix": true
+ },
+ {
+  "league": "IL",
+  "date": "2026-12-14",
+  "home": "Hapoel Haifa",
+  "away": "Hapoel Be'er Sheva",
+  "fix": true
+ },
+ {
+  "league": "IL",
+  "date": "2026-12-14",
+  "home": "Beitar Jerusalem",
+  "away": "Hapoel Tel-Aviv",
+  "fix": true
  }
 ]
