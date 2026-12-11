@@ -104,3 +104,13 @@ made,date,league,home,away,market,sel,label,odds,model_p,ev,kickoff,stake,result
 2026-12-04T20:52,2026-12-05,PL,Man United,Coventry,1x2,h,Man United,1.52,61.0,-7.3,,1.0,3-1,0.52,True,favourite
 2026-12-04T20:52,2026-12-06,LL,Ath Bilbao,Real Madrid,1x2,a,Real Madrid,1.54,60.0,-7.6,,1.0,1-1,-1.0,True,favourite
 2026-12-04T20:52,2026-12-07,SA,Fiorentina,Cagliari,1x2,h,Fiorentina,1.65,56.0,-7.6,,1.0,3-1,0.65,True,favourite
+2026-12-11T23:32,2026-12-14,PL,Hull,Tottenham,1x2,h,Hull,4.51,24.0,8.2,,1.0,,,False,model_ev
+2026-12-11T23:32,2026-12-12,L1,Brest,Troyes,1x2,h,Brest,1.75,55.0,-3.7,,1.0,,,False,favourite
+2026-12-11T23:32,2026-12-14,SA,Atalanta,Genoa,1x2,h,Atalanta,1.79,53.0,-5.1,,1.0,,,False,favourite
+2026-12-11T23:32,2026-12-13,PL,Arsenal,Bournemouth,1x2,h,Arsenal,1.58,60.0,-5.2,,1.0,,,False,favourite
+2026-12-11T23:32,2026-12-13,PL,Brighton,Everton,1x2,h,Brighton,1.69,56.0,-5.4,,1.0,,,False,favourite
+2026-12-11T23:32,2026-12-12,LL,Villarreal,Vallecano,1x2,h,Villarreal,1.63,58.0,-5.5,,1.0,,,False,favourite
+2026-12-11T23:32,2026-12-12,PL,Man City,Chelsea,1x2,h,Man City,1.59,59.0,-6.2,,1.0,,,False,favourite
+2026-12-11T23:32,2026-12-12,SA,Como,Bologna,1x2,h,Como,1.59,59.0,-6.2,,1.0,,,False,favourite
+2026-12-11T23:32,2026-12-13,LL,Sociedad,Getafe,1x2,h,Sociedad,1.53,60.0,-8.2,,1.0,,,False,favourite
+2026-12-11T23:32,2026-12-13,SA,Parma,Fiorentina,1x2,a,Fiorentina,1.56,58.0,-9.5,,1.0,,,False,favourite

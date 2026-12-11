@@ -117,3 +117,12 @@ made,date,league,home,away,key,label,p,price,rank,result,hit,settled,pnl
 2026-12-05T20:31,2026-12-05,L1,Paris FC,Le Mans,x,תיקו,21.0,4.61,3,0-0,True,True,3.61
 2026-12-06T20:33,2026-12-06,L1,Marseille,Nice,1,Marseille מנצחת,49.0,1.96,2,1-0,True,True,0.96
 2026-12-06T20:33,2026-12-06,SA,Milan,Parma,x,תיקו,16.0,6.55,3,1-0,False,True,-1.0
+2026-12-11T23:32,2026-12-12,PL,Man City,Chelsea,1,Man City מנצחת,59.0,1.59,1,,False,False,
+2026-12-11T23:32,2026-12-12,SA,Como,Bologna,1,Como מנצחת,59.0,1.59,2,,False,False,
+2026-12-11T23:32,2026-12-12,LL,Villarreal,Vallecano,1,Villarreal מנצחת,58.0,1.63,3,,False,False,
+2026-12-11T23:32,2026-12-13,PL,Arsenal,Bournemouth,1,Arsenal מנצחת,60.0,1.58,1,,False,False,
+2026-12-11T23:32,2026-12-13,LL,Sociedad,Getafe,1,Sociedad מנצחת,60.0,1.53,2,,False,False,
+2026-12-11T23:32,2026-12-13,SA,Parma,Fiorentina,2,Fiorentina מנצחת,58.0,1.56,3,,False,False,
+2026-12-11T23:32,2026-12-14,SA,Atalanta,Genoa,1,Atalanta מנצחת,53.0,1.79,1,,False,False,
+2026-12-11T23:32,2026-12-14,PL,Hull,Tottenham,2,Tottenham מנצחת,51.0,1.74,2,,False,False,
+2026-12-11T23:32,2026-12-14,LL,Espanol,Celta,1,Espanol מנצחת,38.0,2.55,3,,False,False,
