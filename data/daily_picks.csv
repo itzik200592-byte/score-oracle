@@ -126,6 +126,6 @@ made,date,league,home,away,key,label,p,price,rank,result,hit,settled,pnl
 2026-12-11T23:32,2026-12-14,SA,Atalanta,Genoa,1,Atalanta מנצחת,53.0,1.79,1,,False,False,
 2026-12-11T23:32,2026-12-14,PL,Hull,Tottenham,2,Tottenham מנצחת,51.0,1.74,2,,False,False,
 2026-12-11T23:32,2026-12-14,LL,Espanol,Celta,1,Espanol מנצחת,38.0,2.55,3,,False,False,
-2026-12-13T21:37,2026-12-13,L1,Lyon,Marseille,1,Lyon מנצחת,44.0,2.15,1,,False,False,
-2026-12-13T21:37,2026-12-13,SA,Napoli,Milan,1,Napoli מנצחת,42.0,2.25,2,,False,False,
-2026-12-13T21:37,2026-12-13,LL,Real Madrid,Osasuna,x,תיקו,11.0,9.04,3,,False,False,
+2026-12-13T21:37,2026-12-13,L1,Lyon,Marseille,1,Lyon מנצחת,44.0,2.15,1,1-2,False,True,-1.0
+2026-12-13T21:37,2026-12-13,SA,Napoli,Milan,1,Napoli מנצחת,42.0,2.25,2,1-1,False,True,-1.0
+2026-12-13T21:37,2026-12-13,LL,Real Madrid,Osasuna,x,תיקו,11.0,9.04,3,5-0,False,True,-1.0
